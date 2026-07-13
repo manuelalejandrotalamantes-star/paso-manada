@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paso Manada | Estructura y Bienestar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    /* Importante: Asegurar que el cuerpo permita el scroll */
+    body { 
+        background-color: #000; 
+        color: #fff; 
+        font-family: 'Open Sans', sans-serif; 
+        line-height: 1.6;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* El contenedor ahora tendrá un padding inferior para que el botón no toque el borde */
+    .container { 
+        max-width: 800px; 
+        margin: 0 auto; 
+        padding: 20px; 
+        padding-bottom: 100px; /* <--- ESTO ES LO QUE ARREGLA EL CORTE */
+        width: 100%;
+    }
+
+    /* Header */
+    header { text-align: center; padding: 40px 0; }
+    .logo { width: 120px; margin-bottom: 20px; mix-blend-mode: screen; }
+
+    /* Hero */
+    .hero { text-align: center; margin-bottom: 50px; }
+    h1 { font-family: 'Montserrat', sans-serif; font-size: 28px; margin-bottom: 15px; }
+
+    /* Secciones */
+    section { margin-bottom: 40px; }
+    h2 { font-family: 'Montserrat', sans-serif; font-size: 20px; margin-bottom: 15px; border-left: 4px solid #25D366; padding-left: 15px; }
+
+    .service-card { background: #111; padding: 15px; border-radius: 8px; margin-bottom: 10px; font-size: 14px; }
+
+    /* Tienda CTA */
+    .shop-box { background: linear-gradient(135deg, #25D366, #128C7E); padding: 25px; border-radius: 15px; text-align: center; margin-bottom: 40px; }
+    .btn-shop { display: inline-block; margin-top: 15px; padding: 10px 25px; background: #000; color: #fff; text-decoration: none; border-radius: 25px; font-weight: bold; }
+
+    /* Footer / Saluki */
+    .footer-image { width: 100%; max-width: 400px; display: block; margin: 0 auto; margin-top: 20px; }
+    
+    .cta-footer { text-align: center; padding: 20px 0; }
+    .btn-wa { 
+        background: #25D366; 
+        color: #000; 
+        padding: 15px 25px; 
+        border-radius: 50px; 
+        text-decoration: none; 
+        font-weight: 900; 
+        font-family: 'Montserrat', sans-serif;
+        display: inline-block;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="Logo.png" class="logo" alt="Logo">
+    </header>
+
+    <section class="hero">
+        <h1>Tu tranquilidad, su equilibrio.</h1>
+        <p>Expertos en estructura urbana para tu manada.</p>
+    </section>
+
+    <section>
+        <h2>Nuestros Servicios</h2>
+        <div class="service-card"><strong>Marcha Activa:</strong> Gasto de energía constante y controlado.</div>
+        <div class="service-card"><strong>Estructura Urbana:</strong> Caminatas ordenadas y respeto a distractores.</div>
+        <div class="service-card"><strong>Coexistencia:</strong> Estado mental neutral ante la ciudad.</div>
+    </section>
+
+    <section class="shop-box">
+        <h2>Tienda Online</h2>
+        <p>Próximamente: Premios artesanales y equipo especializado.</p>
+        <a href="#" class="btn-shop">Visitar Tienda (Pronto)</a>
+    </section>
+
+    <section class="cta-footer">
+        <a href="https://wa.me/5215554729598" class="btn-wa">Agenda Evaluación por WhatsApp</a>
+    </section>
+
+    <img src="Saluki.png" class="footer-image" alt="Saluki">
+</div>
+
+</body>
+</html>
